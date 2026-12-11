@@ -4,7 +4,8 @@ from sqlalchemy import URL
 #postgresql+asyncpg://jobtracker_user:qWerty@123@localhost:5432/jobtracker_db
 
 class Setting(BaseSettings):
-    model_config=SettingsConfigDict(env_file=".env")
+   # model_config=SettingsConfigDict(env_file=".env")
+    model_config=SettingsConfigDict(env_file=".env", extra="ignore")
 
     app_name:str="Job Tracker"
 

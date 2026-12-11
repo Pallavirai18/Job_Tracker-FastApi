@@ -1,4 +1,17 @@
-services:
+#services:
+ # db:
+  #  image: postgres:18-trixie
+   # env_file:
+    #  - ./backened/.env
+    #ports:
+     # - "127.0.0.1:5433:5432"
+    #volumes:
+     # - pgdata:/var/lib/postgresqle
+
+#volumes:
+ # pgdata:
+
+ services:
   db:
     image: postgres:18-trixie
     env_file:
@@ -6,7 +19,7 @@ services:
     ports:
       - "127.0.0.1:5433:5432"
     volumes:
-      - pgdata:/var/lib/postgresqle
+      - pgdata:/var/lib/postgresql
 
-volumes:
+ volumes:
   pgdata:
